@@ -2,4 +2,4 @@
 
 ## Glosary
 
-+ [[AAM|AAM]]
++ [[AMM (Automated Market Makers)|AMM]]
